@@ -29,6 +29,19 @@ Traffic-Sign-Recognision/
 ```
 
 ---
+## 🏷️ Classes
+See `class_names.json` for all 43 traffic sign classes, e.g.:
+- Speed limit (20km/h)
+- Stop
+- No entry
+- Pedestrians
+- ...and more
+
+<p align="center">
+   <img src="images/classes.png" alt="All Traffic Sign Classes" width="700"/>
+</p>
+
+---
 
 ## 🚀 Quick Start
 
@@ -79,16 +92,6 @@ interface = gr.Interface(
 - **`models/traffic_sign_model_cnn_10_epochs.pth`**: Trained model weights
 - **`class_names.json`**: Class index to label mapping
 - **`notebooks/German_Traffic_Sign_Recognition_Benchmark.ipynb`**: Training & EDA notebook
-
----
-
-## 🏷️ Classes
-See `class_names.json` for all 43 traffic sign classes, e.g.:
-- Speed limit (20km/h)
-- Stop
-- No entry
-- Pedestrians
-- ...and more
 
 ---
 
