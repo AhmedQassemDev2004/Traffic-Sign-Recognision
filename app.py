@@ -18,7 +18,6 @@ with open("class_names.json", "r") as f:
     class_names = json.load(f)
 
 def classify_image(img: Image.Image):
-    # Preprocess image using your function
     input_tensor = preprocess(img).unsqueeze(0)  # add batch dim
     with torch.no_grad():
         outputs = model(input_tensor)
